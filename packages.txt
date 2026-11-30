@@ -1,1 +1,4 @@
+
 ffmpeg
+libblas3
+liblapack3
